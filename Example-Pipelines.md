@@ -62,3 +62,7 @@ Webcam GL pipeline
 Test image on a rotating cube
 
 `gst-launch-1.0 -v videotestsrc ! glupload ! glfiltercube ! glimagesink`
+
+Webcam on rotating cube (slow)
+
+`gst-launch-1.0 -v v4l2src ! videoconvert ! 'video/x-raw,format=(string)RGBA,width=640,height=480' ! glupload ! glfiltercube ! glimagesink`
