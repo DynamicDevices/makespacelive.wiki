@@ -84,3 +84,13 @@ You will then see a STREAM URL and a STREAM KEY on your Restream dashboard. Note
 
 Run this gstreamer pipeline to stream from your webcam to Restream using RTMP (h.264/FLV)
 
+    export STREAM_URL=...
+    export STREAM_KEY=...
+    gst-launch-1.0 v4l2src ! omxh264enc ! video/x-h264,width=1280,height=720,framerate=25/1 !\
+                   h264parse ! flvmux streamable=true name=mux ! queue ! \
+                   rtmpsink location=${STREAM_URL}/${STREAM_KEY}' live=1 flashver=FME/3.0%20(compatible;%20FMSc%201.0)'
+
+You should then see your webcam image appear on the Restream.io dashboard
+
+## Add audio
+
