@@ -36,5 +36,5 @@ Either continue in a local command shell or open a shell, obtain the IP address 
 
 To install needed gstreamer1.0 dependencies run
 
-`sudo apt-get update`
-`sudo apt-get install `
+    sudo apt-get update
+    sudo apt-get install 
