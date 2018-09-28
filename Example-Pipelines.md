@@ -51,5 +51,8 @@ Format for using glshader
 
 `gst-launch-1.0 videotestsrc ! glupload ! glshader fragment="\"`cat myshader.fs`\"" ! glimagesink`
 
+Simple GL pipeline
+
+`gst-launch-1.0 -v gltestsrc ! 'video/x-raw(memory:GLMemory),width=1280,height=720' ! glimagesink`
 
 
