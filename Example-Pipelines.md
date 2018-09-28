@@ -47,3 +47,9 @@ View video test src with OpenGL rendering
 
 `gst-launch-1.0 videotestsrc ! glimagesink`
 
+Format for using glshader
+
+`gst-launch-1.0 videotestsrc ! glupload ! glshader fragment="\"`cat myshader.fs`\"" ! glimagesink`
+
+
+
