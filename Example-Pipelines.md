@@ -40,3 +40,10 @@ Flip video
 View MJPEG supporting laptop webcam on screen
 
 `gst-launch-1.0 v4l2src ! image/jpeg,width=320,framerate=15/1,rate=15 ! jpegdec ! autovideoconvert ! ximagesink`
+
+# OpenGL
+
+View video test src with OpenGL rendering
+
+`gst-launch-1.0 videotestsrc ! glimagesink`
+
