@@ -29,6 +29,7 @@ Download the latest Raspbian image from [here](https://www.raspberrypi.org/downl
 - Follow the instructions to write the image to a uSD card and boot the RPi from this card.
 - Go through the configuration setup and connect to your local Wifi network
 - Run `sudo rasp-config` and choose `Interfacing Options` to enable the SSH server (useful if you want to continue setup with remote access). Login is `pi` with password `raspberry` unless you changed it during initial setup.
+- Optionally set "Full KMS" under `raspi-config` advanced options->OpenGL to improve OpenGL rendering performance [TBD: Should help support Fisheye dewarping in future]
 
 ## GStreamer 1.0 setup
 
