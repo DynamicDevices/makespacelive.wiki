@@ -55,4 +55,6 @@ Simple GL pipeline
 
 `gst-launch-1.0 -v gltestsrc ! 'video/x-raw(memory:GLMemory),width=1280,height=720' ! glimagesink`
 
+Webcam GL pipeline
 
+`gst-launch-1.0 -v v4l2src ! glupload ! 'video/x-raw(memory:GLMemory),width=1280,height=720' ! glimagesink`
