@@ -37,4 +37,50 @@ Either continue in a local command shell or open a shell, obtain the IP address 
 To install needed gstreamer1.0 dependencies run
 
     sudo apt-get update
-    sudo apt-get install 
+    apt-get install gstreamer1.0-tools
+
+## Testing
+
+### GStreamer
+
+To test that gstreamer is working, first run
+
+    export DISPLAY=:0
+    gst-launch-1.0 videotestsrc ! autovideosink
+
+### Webcam
+
+To test the webcam is present, run
+
+    lsusb
+
+You should see something like
+
+    Bus 001 Device 004: ID 046d:0825 Logitech, Inc. Webcam C270
+
+If you then run
+
+   ls /dev/video0
+
+You should see this file is present, which means the webcam is persent and the driver is working
+
+Then launch a gstreamer pipeline to see the webcam image locally
+
+   gst-launch-1.0 v4l2src ! 'video/x-raw,width=1280, height=720' ! videoconvert ! fbdevsink
+
+## Restream.io
+
+We stream A/V up to the Restream platform at present as this enables us to live stream on from Restream to Youtube, Twitch, Facebook and many other end points.
+
+Go to the Restream.io website and setup a free account [here](https://restream.io/channel)
+
+(You may also need to set up a channel to Twitch, Youtube or other)
+
+You will then see a STREAM URL and a STREAM KEY on your Restream dashboard. Note these down
+
+(Click on the stream key to see it)
+
+## Live stream video to Restream.io
+
+Run this gstreamer pipeline to stream from your webcam to Restream using RTMP (h.264/FLV)
+
