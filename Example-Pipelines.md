@@ -58,3 +58,7 @@ Simple GL pipeline
 Webcam GL pipeline
 
 `gst-launch-1.0 -v v4l2src ! glupload ! 'video/x-raw(memory:GLMemory),width=1280,height=720' ! glimagesink`
+
+Test image on a rotating cube
+
+`gst-launch-1.0 -v videotestsrc ! glupload ! glfiltercube ! glimagesink`
