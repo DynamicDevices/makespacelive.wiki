@@ -66,3 +66,7 @@ Test image on a rotating cube
 Webcam on rotating cube (slow)
 
 `gst-launch-1.0 -v v4l2src ! videoconvert ! 'video/x-raw,format=(string)RGBA,width=640,height=480' ! glupload ! glfiltercube ! glimagesink`
+
+Upload / Download test
+
+`gst-launch-1.0 -v videotestsrc ! 'video/x-raw,format=RGBA' ! glupload ! glcolorscale ! gldownload ! videoconvert ! ximagesink`
