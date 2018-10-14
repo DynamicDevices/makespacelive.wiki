@@ -13,3 +13,5 @@
 - The projector doesn't capture very well. It might be useful to have a direct capture of the laptop screen(s) to add as a stream?
 
 - Items on the main table (projector cable etc.) look messy. Need to tidy these away in future
+
+- Shots with speakers together, audience for playlist thumbnails in future?
