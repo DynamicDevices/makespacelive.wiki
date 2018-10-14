@@ -11,4 +11,6 @@ http://blog.nirbheek.in/2018/02/gstreamer-webrtc.html
 
 ## Utilities
 
-Trandcoding - https://handbrake.fr/
+Transcoding - https://handbrake.fr/
+
+Video Editing - https://www.blackmagicdesign.com/uk/products/davinciresolve/
