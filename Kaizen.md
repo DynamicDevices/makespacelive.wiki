@@ -1,0 +1,11 @@
+# Lessons Learned
+
+## Takeaways from capturing MakingItConf (12/10/18)
+
+- Flicker from fluorescent lights is present. Should probably capture at 25fps in future. Also try anti-flicker camera settings? Can anything be done in post-processing?
+
+- Room is quite dark. Can we improve lighting or use another camera which is better in low light conditions
+
+- With one camera it was difficult to capture the speakers as they repositioned themselves. Should we ask speakers to stay within an area in future or have multiple camera angles?
+
+- With one microphone audience questions sometimes got lost. Should we have multiple mics, multiple cameras to capture the audience when they are asking questions?
