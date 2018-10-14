@@ -11,3 +11,5 @@
 - With one microphone audience questions sometimes got lost. Should we have multiple mics, multiple cameras to capture the audience when they are asking questions?
 
 - The projector doesn't capture very well. It might be useful to have a direct capture of the laptop screen(s) to add as a stream?
+
+- Items on the main table (projector cable etc.) look messy. Need to tidy these away in future
