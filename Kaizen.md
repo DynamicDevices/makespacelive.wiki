@@ -9,3 +9,5 @@
 - With one camera it was difficult to capture the speakers as they repositioned themselves. Should we ask speakers to stay within an area in future or have multiple camera angles?
 
 - With one microphone audience questions sometimes got lost. Should we have multiple mics, multiple cameras to capture the audience when they are asking questions?
+
+- The projector doesn't capture very well. It might be useful to have a direct capture of the laptop screen(s) to add as a stream?
