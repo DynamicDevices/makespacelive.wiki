@@ -15,3 +15,5 @@
 - Items on the main table (projector cable etc.) look messy. Need to tidy these away in future
 
 - Shots with speakers together, audience for playlist thumbnails in future?
+
+- It takes quite a long time to render and upload videos. Then any changes take a similar amount of time for re-rendering and uploads. Worth having a workflow to determine outputs to minimise reworking.
