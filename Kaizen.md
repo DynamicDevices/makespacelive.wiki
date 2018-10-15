@@ -1,5 +1,9 @@
 # Lessons Learned
 
+## Takeaways from IoT Liverpool
+
+- When we put the lights off for AndySC's talk the video goes very dark (to be expected I guess!). Need to have a think about how to mitigate this. Cameras that are good in low light conditions and auto-correct? Have to look at how PiCams/Webcams perform in this context
+
 ## Takeaways from capturing MakingItConf (12/10/18)
 
 - Flicker from fluorescent lights is present. Should probably capture at 25fps in future. Also try anti-flicker camera settings? Can anything be done in post-processing?
