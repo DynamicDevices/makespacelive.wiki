@@ -82,3 +82,7 @@ NB. Needs custom FFMPEG built with Rpi OMX acceleration
 `ffmpeg -f v4l2 -framerate 25 -video_size 640x480 -i /dev/video0 -vcodec h264_omx -b:v 2.5M -g 50 -f flv rtmp://$stream/$key`
 
 `ffmpeg -f v4l2 -framerate 25 -video_size 1280x720 -i /dev/video0 -vcodec h264_omx -b:v 2.5M -g 50 -f flv rtmp://$stream/$key`
+
+### With Audio
+
+`ffmpeg -f alsa -ac 1 -i hw:1 -f v4l2 -framerate 25 -video_size 1280x720 -i /dev/video0 -vcodec h264_omx -b:v 2.5M -g 50 -c:a aac -ar 44100 -b:a 128k -f flv rtmp://$stream/$key`
