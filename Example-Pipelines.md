@@ -79,6 +79,8 @@ Upload / Download test
 
 NB. Needs custom FFMPEG built with Rpi OMX acceleration
 
+### Video Only
+
 `ffmpeg -f v4l2 -framerate 25 -video_size 640x480 -i /dev/video0 -vcodec h264_omx -b:v 2.5M -g 50 -f flv rtmp://$stream/$key`
 
 `ffmpeg -f v4l2 -framerate 25 -video_size 1280x720 -i /dev/video0 -vcodec h264_omx -b:v 2.5M -g 50 -f flv rtmp://$stream/$key`
