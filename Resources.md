@@ -3,6 +3,10 @@
 
 http://paulbourke.net/dome/fish2/
 
+## FFMPEG
+
+https://trac.ffmpeg.org/wiki/EncodingForStreamingSites
+
 ## GStreamer
 
 ### WebRTC
