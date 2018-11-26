@@ -13,6 +13,10 @@ https://trac.ffmpeg.org/wiki/EncodingForStreamingSites
 
 http://blog.nirbheek.in/2018/02/gstreamer-webrtc.html
 
+### OpenCV
+
+https://www.pyimagesearch.com/2017/10/09/optimizing-opencv-on-the-raspberry-pi/
+
 ## Utilities
 
 ### Transcoding 
