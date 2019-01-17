@@ -91,6 +91,6 @@ NB. Needs custom FFMPEG built with Rpi OMX acceleration
 
 ### For PiCam
 
-`raspivid -o - -t 0 -w 1280 -h 720 -ev 25 -ex nightpreview -fps 25 -b 6000000 | ffmpeg -f alsa -thread_queue_size 512 -ac 1 -i hw:1 -f h264 -i - -vcodec copy  -c:a aac -ar 44100 -b:a 128k -f flv rtmp://eu-london.restream.io/live/re_922795_1c7f5299cae3cb36e5f4`
+`raspivid -o - -t 0 -w 1280 -h 720 -ev 25 -ex nightpreview -fps 25 -b 6000000 | ffmpeg -f alsa -thread_queue_size 512 -ac 1 -i hw:1 -f h264 -i - -vcodec copy  -c:a aac -ar 44100 -b:a 128k -f flv rtmp://$stream/$key`
 
 Note if we're setting `-ac 1` for one channel and the connected device has 2 channels FFMPEG will fail
