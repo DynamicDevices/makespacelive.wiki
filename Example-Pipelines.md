@@ -94,3 +94,15 @@ NB. Needs custom FFMPEG built with Rpi OMX acceleration
 `raspivid -o - -t 0 -w 1280 -h 720 -ev 25 -ex nightpreview -fps 25 -b 6000000 | ffmpeg -f alsa -thread_queue_size 512 -ac 1 -i hw:1 -f h264 -i - -vcodec copy  -c:a aac -ar 44100 -b:a 128k -f flv rtmp://$stream/$key`
 
 Note if we're setting `-ac 1` for one channel and the connected device has 2 channels FFMPEG will fail
+
+With delay...
+
+```
+raspivid -o - -t 0 -w 1280 -h 720 -ev 25 -ex auto -fps 25 -b 6000000 | \
+ffmpeg \
+-itsoffset -0.5 \
+-thread_queue_size 1024 -f alsa -ac 1 -ar 44100 -i hw:1 -thread_queue_size 512  \
+-use_wallclock_as_timestamps 1 -f h264 \
+-i - -vcodec copy -c:a aac -b:a 128k \
+-f flv rtmp://eu-london.restream.io/live/re_922795_1c7f5299cae3cb36e5f4
+```
