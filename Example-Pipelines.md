@@ -104,5 +104,5 @@ ffmpeg \
 -thread_queue_size 1024 -f alsa -ac 1 -ar 44100 -i hw:1 -thread_queue_size 512  \
 -use_wallclock_as_timestamps 1 -f h264 \
 -i - -vcodec copy -c:a aac -b:a 128k \
--f flv rtmp://eu-london.restream.io/live/re_922795_1c7f5299cae3cb36e5f4
+-f flv rtmp://$stream/$key
 ```
