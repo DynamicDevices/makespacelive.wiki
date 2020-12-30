@@ -106,3 +106,12 @@ ffmpeg \
 -i - -vcodec copy -c:a aac -b:a 128k \
 -f flv rtmp://$stream/$key
 ```
+
+# Sending FFMPEG to Restreamer
+
+Test video source
+
+```
+ffmpeg -f lavfi -i testsrc=size=1280x720:rate=25 -c:v libx264 -preset fast -pix_fmt yuv420p -s 1280x800 -c:a aac -b:a 160k -ar 44100 -threads 0   -f flv rtmp://mybees.co.uk:82/live/external.stream?token=b335
+```
+ 
